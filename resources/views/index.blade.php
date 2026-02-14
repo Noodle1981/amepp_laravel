@@ -4,210 +4,180 @@
 
 @section('content')
     <!-- Sección Principal (Hero) -->
-    <section id="principal" class="d-flex align-items-center justify-content-center text-center">
-        <div class="hero-content">
-            <h1 class="display-3 fw-bold text-white" data-aos="fade-up">Bienvenidos a AMEPP</h1>
-            <p class="lead my-4 text-white" data-aos="fade-up" data-aos-delay="200">Tu mutual de confianza, comprometida
-                con el bienestar de los empleados públicos.</p>
-            <a href="#beneficios" class="btn btn-lg btn-light text-primary fw-bold" data-aos="fade-up"
-                data-aos-delay="400">Descubre los Beneficios</a>
+    <section id="principal" class="min-h-screen flex items-center justify-center text-center relative bg-fixed bg-center bg-cover" style="background-image: linear-gradient(45deg, rgba(138, 16, 102, 0.85), rgba(11, 169, 228, 0.75)), url('{{ asset('img/comision.jpg') }}');">
+        <div class="max-w-5xl mx-auto px-6 py-12 bg-black/20 backdrop-blur-sm rounded-3xl shadow-2xl">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 text-shadow-lg" data-aos="fade-up">Bienvenidos a AMEPP</h1>
+            <p class="text-xl md:text-3xl text-white/95 mb-10 font-light leading-relaxed" data-aos="fade-up" data-aos-delay="200">Tu mutual de confianza, comprometida con el bienestar de los empleados públicos.</p>
+            <a href="#beneficios" class="inline-block px-10 py-5 bg-white text-amepp-naranja font-bold text-lg rounded-full shadow-2xl hover:bg-amepp-naranja hover:text-white transform hover:-translate-y-2 hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="400">Descubre los Beneficios</a>
         </div>
     </section>
+
     <!-- Sección Quiénes Somos -->
-    <section id="quienes-somos" class="py-5">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6" data-aos="fade-right">
-                    <h2 class="section-title">Quiénes Somos</h2>
-                    <p class="lead">AMEPP es una asociación mutual que nuclea a los empleados públicos de la provincia,
-                        brindando servicios y beneficios pensados para mejorar su calidad de vida y la de sus familias.
-                    </p>
-                    <p>Con más de <span class="counter fw-bold" data-target="20">0</span> años de trayectoria, nos hemos
-                        consolidado como un referente en el sector, trabajando día a día con compromiso y transparencia.
-                    </p>
-                    <div class="row mt-4">
-                        <div class="col-md-6">
-                            <h4><i class="bi bi-bullseye text-primary me-2"></i>Misión</h4>
-                            <p>Brindar soluciones integrales y accesibles a nuestros asociados.</p>
+    <section id="quienes-somos" class="section-padding bg-amepp-light">
+        <div class="container-custom">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="section-title text-left after:mx-0">Quiénes Somos</h2>
+                    <p class="text-responsive leading-relaxed text-gray-700 mb-6">AMEPP es una asociación mutual que nuclea a los empleados públicos de la provincia, brindando servicios y beneficios pensados para mejorar su calidad de vida y la de sus familias.</p>
+                    <p class="text-gray-600 mb-8 text-lg">Con más de <span class="font-bold text-3xl text-amepp-turquesa counter" data-target="20">0</span> años de trayectoria, nos hemos consolidado como un referente en el sector, trabajando día a día con compromiso y transparencia.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-2 flex items-center"><i class="bi bi-bullseye text-amepp-turquesa mr-2"></i>Misión</h4>
+                            <p class="text-gray-600">Brindar soluciones integrales y accesibles a nuestros asociados.</p>
                         </div>
-                        <div class="col-md-6">
-                            <h4><i class="bi bi-eye text-primary me-2"></i>Visión</h4>
-                            <p>Ser la mutual líder reconocida por su excelencia y cercanía con el empleado público.</p>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2 flex items-center"><i class="bi bi-eye text-amepp-turquesa mr-2"></i>Visión</h4>
+                            <p class="text-gray-600">Ser la mutual líder reconocida por su excelencia y cercanía con el empleado público.</p>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-delay="200">
-                    <img src="{{ asset('img/quienes-somos-img.jpg') }}" class="img-fluid rounded shadow-lg"
-                        alt="Equipo AMEPP o Imagen Representativa">
+                <div class="text-center" data-aos="fade-left" data-aos-delay="200">
+                    <img src="{{ asset('img/quienes-somos-img.jpg') }}" class="w-full max-h-[450px] object-cover rounded-2xl shadow-2xl" alt="Equipo AMEPP o Imagen Representativa">
                 </div>
             </div>
-            <div class="row text-center mt-5 pt-4 stats-counters">
-                <div class="col-md-4" data-aos="zoom-in">
-                    <i class="bi bi-people-fill display-4 text-primary mb-2"></i>
-                    <h3><span class="counter" data-target="5000">0</span>+</h3>
-                    <p class="text-muted">Socios Activos</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center mt-16 pt-8">
+                <div class="p-6 transition duration-300 hover:scale-105" data-aos="zoom-in">
+                    <i class="bi bi-people-fill text-6xl text-amepp-turquesa mb-4 inline-block"></i>
+                    <h3 class="text-4xl font-bold mb-2"><span class="counter" data-target="5000">0</span>+</h3>
+                    <p class="text-gray-500 font-semibold">Socios Activos</p>
                 </div>
-                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
-                    <i class="bi bi-patch-check-fill display-4 text-primary mb-2"></i>
-                    <h3><span class="counter" data-target="150">0</span>+</h3>
-                    <p class="text-muted">Convenios y Acuerdos</p>
+                <div class="p-6 transition duration-300 hover:scale-105" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="bi bi-patch-check-fill text-6xl text-amepp-naranja mb-4 inline-block"></i>
+                    <h3 class="text-4xl font-bold mb-2"><span class="counter" data-target="150">0</span>+</h3>
+                    <p class="text-gray-500 font-semibold">Convenios y Acuerdos</p>
                 </div>
-                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
-                    <i class="bi bi-calendar-check-fill display-4 text-primary mb-2"></i>
-                    <h3><span class="counter" data-target="20">0</span>+</h3>
-                    <p class="text-muted">Años de Experiencia</p>
+                <div class="p-6 transition duration-300 hover:scale-105" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="bi bi-calendar-check-fill text-6xl text-amepp-verdepasto mb-4 inline-block"></i>
+                    <h3 class="text-4xl font-bold mb-2"><span class="counter" data-target="20">0</span>+</h3>
+                    <p class="text-gray-500 font-semibold">Años de Experiencia</p>
                 </div>
             </div>
         </div>
     </section>
-    <section id="institucional" class="py-5 bg-light-subtle"> <!--fondo suave -->
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Nuestra Institución en Imágenes</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">Un vistazo a nuestros momentos y
-                espacios.</p>
 
-            <div id="carouselInstitucional" class="carousel slide shadow-lg rounded overflow-hidden"
-                data-bs-ride="carousel" data-aos="zoom-in-up" data-aos-delay="200">
-                <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#carouselInstitucional" data-bs-slide-to="0" class="active"
-                        aria-current="true" aria-label="Slide 1"></button>
-                    <button type="button" data-bs-target="#carouselInstitucional" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
-                    <button type="button" data-bs-target="#carouselInstitucional" data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
-                    <!-- Añadir más botones si hay que poner más imágenes -->
-                </div>
-                <div class="carousel-inner">
-                    <div class="carousel-item active" data-bs-interval="4000">
-                        <img src="{{ asset('img/institucional1.jpg') }}" class="d-block w-100 carousel-image"
-                            alt="Imagen institucional 1">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h5>Espacios Modernos</h5>
+    <!-- Sección Institucional (Carrusel simplificado con CSS snap) -->
+    <section id="institucional" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-headings font-bold text-amepp-morado mb-4 text-center relative pb-2 after:content-[''] after:block after:w-16 after:h-1 after:bg-gradient-to-r after:from-amepp-naranja after:to-amepp-rosadofluo after:mx-auto after:mt-2" data-aos="fade-up">Nuestra Institución en Imágenes</h2>
+            <p class="text-center text-xl text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">Un vistazo a nuestros momentos y espacios.</p>
+
+            <!-- Carrusel CSS Snap -->
+            <div class="relative w-full overflow-hidden rounded-2xl shadow-2xl" data-aos="zoom-in-up" data-aos-delay="200">
+                <div class="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide">
+                    <!-- Slide 1 -->
+                    <div class="min-w-full snap-center relative">
+                        <img src="{{ asset('img/institucional1.jpg') }}" class="w-full h-[550px] object-cover" alt="Espacios Modernos">
+                        <div class="absolute bottom-0 left-0 w-full bg-black/50 p-6 text-white text-center">
+                            <h5 class="text-2xl font-bold">Espacios Modernos</h5>
                             <p>Instalaciones pensadas para tu comodidad.</p>
                         </div>
                     </div>
-                    <div class="carousel-item" data-bs-interval="4000">
-                        <img src="{{ asset('img/institucional2.jpg') }}" class="d-block w-100 carousel-image"
-                            alt="Imagen institucional 2">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h5>Eventos y Comunidad</h5>
+                    <!-- Slide 2 -->
+                    <div class="min-w-full snap-center relative">
+                        <img src="{{ asset('img/institucional2.jpg') }}" class="w-full h-[550px] object-cover" alt="Eventos y Comunidad">
+                        <div class="absolute bottom-0 left-0 w-full bg-black/50 p-6 text-white text-center">
+                            <h5 class="text-2xl font-bold">Eventos y Comunidad</h5>
                             <p>Fomentando la unión entre nuestros asociados.</p>
                         </div>
                     </div>
-                    <div class="carousel-item" data-bs-interval="4000">
-                        <img src="{{ asset('img/institucional3.jpg') }}" class="d-block w-100 carousel-image"
-                            alt="Imagen institucional 3">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h5>Compromiso Diario</h5>
+                    <!-- Slide 3 -->
+                    <div class="min-w-full snap-center relative">
+                        <img src="{{ asset('img/institucional3.jpg') }}" class="w-full h-[550px] object-cover" alt="Compromiso Diario">
+                        <div class="absolute bottom-0 left-0 w-full bg-black/50 p-6 text-white text-center">
+                            <h5 class="text-2xl font-bold">Compromiso Diario</h5>
                             <p>Trabajando por y para los empleados públicos.</p>
                         </div>
                     </div>
-                    <!-- Añadir más carousel-item si hay más imágenes -->
                 </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carouselInstitucional"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Anterior</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carouselInstitucional"
-                    data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Siguiente</span>
-                </button>
+                <div class="absolute inset-0 flex items-center justify-between px-4 pointer-events-none">
+                    <span class="text-white text-opacity-50 text-sm bg-black/30 px-2 rounded">Desliza para ver más &rarr;</span>
+                </div>
             </div>
         </div>
     </section>
+
     <!-- Sección Beneficios -->
-    <section id="beneficios" class="py-5 bg-light-subtle">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Nuestros Beneficios</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">Descubre todo lo que AMEPP tiene
-                para ofrecerte.</p>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <!-- Ejemplo de Card Beneficio -->
-                <div class="col" data-aos="fade-up" data-aos-delay="150">
-                    <div class="card h-100 text-center custom-card shadow-sm">
-                        <div class="card-body">
-                            <div class="icon-circle bg-primary text-white mb-3 mx-auto"><i
-                                    class="bi bi-shield-check fs-2"></i></div>
-                            <h5 class="card-title">Asesoramiento Legal</h5>
-                            <p class="card-text">Acceso a consultas legales gratuitas o con aranceles preferenciales
-                                para proteger tus derechos.</p>
+    <section id="beneficios" class="section-padding bg-amepp-light">
+        <div class="container-custom">
+            <h2 class="section-title" data-aos="fade-up">Nuestros Beneficios</h2>
+            <p class="text-center text-responsive text-gray-600 mb-16 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Descubre todo lo que AMEPP tiene para ofrecerte.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Beneficio 1 -->
+                <div class="group h-full" data-aos="fade-up" data-aos-delay="150">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full relative border-t-4 border-amepp-naranja transition duration-300 hover:-translate-y-2 hover:shadow-xl p-8 text-center">
+                        <div class="w-20 h-20 mx-auto bg-amepp-naranja text-white rounded-full flex items-center justify-center mb-6 shadow-md text-3xl">
+                            <i class="bi bi-shield-check"></i>
                         </div>
+                        <h5 class="text-xl font-bold text-amepp-morado mb-3">Asesoramiento Legal</h5>
+                        <p class="text-gray-600">Acceso a consultas legales gratuitas o con aranceles preferenciales para proteger tus derechos.</p>
                     </div>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="250">
-                    <div class="card h-100 text-center custom-card shadow-sm">
-                        <div class="card-body">
-                            <div class="icon-circle bg-primary text-white mb-3 mx-auto"><i
-                                    class="bi bi-heart-pulse fs-2"></i></div>
-                            <h5 class="card-title">Cobertura de Salud</h5>
-                            <p class="card-text">Convenios con prestadores médicos y descuentos en farmacias para cuidar
-                                tu bienestar.</p>
+                <!-- Beneficio 2 -->
+                <div class="group h-full" data-aos="fade-up" data-aos-delay="250">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full relative border-t-4 border-amepp-rosadofluo transition duration-300 hover:-translate-y-2 hover:shadow-xl p-8 text-center">
+                        <div class="w-20 h-20 mx-auto bg-amepp-rosadofluo text-white rounded-full flex items-center justify-center mb-6 shadow-md text-3xl">
+                            <i class="bi bi-heart-pulse"></i>
                         </div>
+                        <h5 class="text-xl font-bold text-amepp-morado mb-3">Cobertura de Salud</h5>
+                        <p class="text-gray-600">Convenios con prestadores médicos y descuentos en farmacias para cuidar tu bienestar.</p>
                     </div>
                 </div>
-                <div class="col" data-aos="fade-up" data-aos-delay="350">
-                    <div class="card h-100 text-center custom-card shadow-sm">
-                        <div class="card-body">
-                            <div class="icon-circle bg-primary text-white mb-3 mx-auto"><i
-                                    class="bi bi-piggy-bank fs-2"></i></div>
-                            <h5 class="card-title">Ayuda Económica</h5>
-                            <p class="card-text">Líneas de crédito y subsidios accesibles para tus proyectos y
-                                necesidades.</p>
+                <!-- Beneficio 3 -->
+                <div class="group h-full" data-aos="fade-up" data-aos-delay="350">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full relative border-t-4 border-amepp-verdepasto transition duration-300 hover:-translate-y-2 hover:shadow-xl p-8 text-center">
+                        <div class="w-20 h-20 mx-auto bg-amepp-verdepasto text-white rounded-full flex items-center justify-center mb-6 shadow-md text-3xl">
+                            <i class="bi bi-piggy-bank"></i>
                         </div>
+                        <h5 class="text-xl font-bold text-amepp-morado mb-3">Ayuda Económica</h5>
+                        <p class="text-gray-600">Líneas de crédito y subsidios accesibles para tus proyectos y necesidades.</p>
                     </div>
                 </div>
-                <!-- Añadir más cards de beneficios aquí -->
             </div>
         </div>
     </section>
 
     <!-- Sección Servicios -->
-    <section id="servicios" class="py-5">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Nuestras Propuestas</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">Explora los talleres, servicios y
-                beneficios que tenemos para ti.</p>
-            <!-- Usamos row-cols-lg-3 para que se muestren 3 tarjetas en línea en pantallas grandes -->
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col" data-aos="zoom-in-up">
-                    <a href="{{ url('/talleres') }}" class="card-link">
-                        <div class="card h-100 custom-card shadow-sm">
-                            <div class="card-body d-flex align-items-center">
-                                <i class="bi bi-easel-fill fs-2 text-primary me-3"></i>
-                                <div>
-                                    <h5 class="card-title">Talleres</h5>
-                                    <p class="card-text">Descubre nuestra oferta de talleres formativos y recreativos.
-                                    </p>
-                                </div>
+    <section id="servicios" class="section-padding bg-amepp-gray">
+        <div class="container-custom">
+            <h2 class="section-title" data-aos="fade-up">Nuestras Propuestas</h2>
+            <p class="text-center text-responsive text-gray-600 mb-16 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Explora los talleres, servicios y beneficios que tenemos para ti.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Talleres -->
+                <div class="h-full" data-aos="zoom-in-up">
+                    <a href="{{ url('/talleres') }}" class="block h-full group">
+                        <div class="card-custom p-8 flex items-center h-full">
+                            <i class="bi bi-easel-fill text-6xl text-amepp-turquesa mr-6 group-hover:scale-110 transition-transform duration-300"></i>
+                            <div>
+                                <h5 class="text-xl font-bold text-amepp-morado mb-2">Talleres</h5>
+                                <p class="text-gray-600">Descubre nuestra oferta de talleres formativos y recreativos.</p>
                             </div>
                         </div>
                     </a>
                 </div>
-                <div class="col" data-aos="zoom-in-up" data-aos-delay="100">
-                    <a href="{{ url('/servicios') }}" class="card-link">
-                        <div class="card h-100 custom-card shadow-sm">
-                            <div class="card-body d-flex align-items-center">
-                                <i class="bi bi-gear-wide-connected fs-2 text-primary me-3"></i>
-                                <div>
-                                    <h5 class="card-title">Servicios</h5>
-                                    <p class="card-text">Conoce los diferentes servicios que ofrecemos para apoyarte.
-                                    </p>
-                                </div>
+                <!-- Servicios -->
+                <div class="h-full" data-aos="zoom-in-up" data-aos-delay="100">
+                    <a href="{{ url('/servicios') }}" class="block h-full group">
+                        <div class="card-custom p-8 flex items-center h-full">
+                            <i class="bi bi-gear-wide-connected text-6xl text-amepp-lilaclaro mr-6 group-hover:scale-110 transition-transform duration-300"></i>
+                            <div>
+                                <h5 class="text-xl font-bold text-amepp-morado mb-2">Servicios</h5>
+                                <p class="text-gray-600">Conoce los diferentes servicios que ofrecemos para apoyarte.</p>
                             </div>
                         </div>
                     </a>
                 </div>
-                <div class="col" data-aos="zoom-in-up" data-aos-delay="200">
-                    <a href="{{ url('/beneficios') }}" class="card-link">
-                        <div class="card h-100 custom-card shadow-sm">
-                            <div class="card-body d-flex align-items-center">
-                                <i class="bi bi-card-checklist fs-2 text-primary me-3"></i>
-                                <div>
-                                    <h5 class="card-title">Beneficios</h5>
-                                    <p class="card-text">Accede a convenios y beneficios exclusivos para miembros.</p>
-                                </div>
+                <!-- Beneficios Link -->
+                <div class="h-full" data-aos="zoom-in-up" data-aos-delay="200">
+                    <a href="{{ url('/beneficios') }}" class="block h-full group">
+                        <div class="card-custom p-8 flex items-center h-full">
+                            <i class="bi bi-card-checklist text-6xl text-amepp-morado mr-6 group-hover:scale-110 transition-transform duration-300"></i>
+                            <div>
+                                <h5 class="text-xl font-bold text-amepp-morado mb-2">Beneficios</h5>
+                                <p class="text-gray-600">Accede a convenios y beneficios exclusivos para miembros.</p>
                             </div>
                         </div>
                     </a>
@@ -216,126 +186,111 @@
         </div>
     </section>
 
-    <section id="turismo" class="py-5">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Destinos y Experiencias con ROCIO TOUR</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">
-                Descubre las últimas propuestas de viaje que ROCIO TOUR tiene para vos. ¡Prepara tus maletas!
-            </p>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-4">
-                <!-- Viaje Destacado 1 (Ejemplo - vendría de la BD) -->
-                <div class="col" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100 shadow-sm trip-card">
-                        <a href="{{ url('/viajes') }}#viaje-id-1" class="card-link-img"> {/* Enlace al ancla en viajes.html o a
-                            una pág. de detalle */}
-                            <img src="https://via.placeholder.com/400x250.png?text=Flyer+Viaje+Patagonia"
-                                class="card-img-top" alt="Viaje a la Patagonia">
+    <!-- Sección Turismo -->
+    <section id="turismo" class="section-padding bg-white">
+        <div class="container-custom">
+            <h2 class="section-title" data-aos="fade-up">Destinos y Experiencias con ROCIO TOUR</h2>
+            <p class="text-center text-responsive text-gray-600 mb-16 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Descubre las últimas propuestas de viaje que ROCIO TOUR tiene para vos. ¡Prepara tus maletas!</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Viaje 1 -->
+                <div class="h-full" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full hover:-translate-y-2 hover:shadow-xl transition duration-300 flex flex-col">
+                        <a href="{{ url('/viajes') }}#viaje-id-1" class="block overflow-hidden h-56">
+                            <img src="https://via.placeholder.com/400x250.png?text=Flyer+Viaje+Patagonia" class="w-full h-full object-cover transition duration-300 hover:scale-105 hover:brightness-90" alt="Viaje a la Patagonia">
                         </a>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="{{ url('/viajes') }}#viaje-id-1"
-                                    class="text-decoration-none text-dark">Aventura en la Patagonia</a></h5>
-                            <p class="card-text">Explora glaciares, montañas y lagos en un viaje inolvidable. Salida
-                                grupal confirmada.</p>
+                        <div class="p-6 flex-grow">
+                            <h5 class="text-xl font-bold mb-3"><a href="{{ url('/viajes') }}#viaje-id-1" class="text-amepp-dark hover:text-amepp-turquesa transition duration-300 no-underline">Aventura en la Patagonia</a></h5>
+                            <p class="text-gray-600">Explora glaciares, montañas y lagos en un viaje inolvidable. Salida grupal confirmada.</p>
                         </div>
-                        <div class="card-footer bg-transparent border-top-0">
-                            <small class="text-muted">Publicado: 28 de Julio, 2024</small>
-                            <br>
-                            <small class="text-success fw-bold">Fecha del viaje: 15 de Septiembre, 2024</small>
+                        <div class="p-6 pt-0 border-t border-gray-100 mt-auto">
+                            <small class="text-gray-500 block mb-1">Publicado: 28 de Julio, 2024</small>
+                            <small class="text-green-600 font-bold">Fecha del viaje: 15 de Septiembre, 2024</small>
                         </div>
                     </div>
                 </div>
 
-                <!-- Viaje Destacado 2 (Ejemplo) -->
-                <div class="col" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card h-100 shadow-sm trip-card">
-                        <a href="{{ url('/viajes') }}#viaje-id-2" class="card-link-img">
-                            <img src="https://via.placeholder.com/400x250.png?text=Flyer+Viaje+Norte"
-                                class="card-img-top" alt="Viaje al Norte Argentino">
+                <!-- Viaje 2 -->
+                <div class="h-full" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full hover:-translate-y-2 hover:shadow-xl transition duration-300 flex flex-col">
+                        <a href="{{ url('/viajes') }}#viaje-id-2" class="block overflow-hidden h-56">
+                            <img src="https://via.placeholder.com/400x250.png?text=Flyer+Viaje+Norte" class="w-full h-full object-cover transition duration-300 hover:scale-105 hover:brightness-90" alt="Viaje al Norte Argentino">
                         </a>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="{{ url('/viajes') }}#viaje-id-2"
-                                    class="text-decoration-none text-dark">Colores del Norte Argentino</a></h5>
-                            <p class="card-text">Descubre la cultura, paisajes y gastronomía de Salta y Jujuy.</p>
+                        <div class="p-6 flex-grow">
+                            <h5 class="text-xl font-bold mb-3"><a href="{{ url('/viajes') }}#viaje-id-2" class="text-amepp-dark hover:text-amepp-turquesa transition duration-300 no-underline">Colores del Norte Argentino</a></h5>
+                            <p class="text-gray-600">Descubre la cultura, paisajes y gastronomía de Salta y Jujuy.</p>
                         </div>
-                        <div class="card-footer bg-transparent border-top-0">
-                            <small class="text-muted">Publicado: 25 de Julio, 2024</small>
-                            <br>
-                            <small class="text-success fw-bold">Fecha del viaje: 10 de Octubre, 2024</small>
+                        <div class="p-6 pt-0 border-t border-gray-100 mt-auto">
+                            <small class="text-gray-500 block mb-1">Publicado: 25 de Julio, 2024</small>
+                            <small class="text-green-600 font-bold">Fecha del viaje: 10 de Octubre, 2024</small>
                         </div>
                     </div>
                 </div>
 
-                <!-- Viaje Destacado 3 (Ejemplo) -->
-                <div class="col" data-aos="fade-up" data-aos-delay="400">
-                    <div class="card h-100 shadow-sm trip-card">
-                        <a href="{{ url('/viajes') }}#viaje-id-3" class="card-link-img">
-                            <img src="https://via.placeholder.com/400x250.png?text=Flyer+Viaje+Cataratas"
-                                class="card-img-top" alt="Viaje a Cataratas del Iguazú">
+                <!-- Viaje 3 -->
+                <div class="h-full" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full hover:-translate-y-2 hover:shadow-xl transition duration-300 flex flex-col">
+                        <a href="{{ url('/viajes') }}#viaje-id-3" class="block overflow-hidden h-56">
+                            <img src="https://via.placeholder.com/400x250.png?text=Flyer+Viaje+Cataratas" class="w-full h-full object-cover transition duration-300 hover:scale-105 hover:brightness-90" alt="Viaje a Cataratas del Iguazú">
                         </a>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="{{ url('/viajes') }}#viaje-id-3"
-                                    class="text-decoration-none text-dark">Maravilla Natural: Cataratas</a></h5>
-                            <p class="card-text">Siente la fuerza de la naturaleza en una de las maravillas del mundo.
-                            </p>
+                        <div class="p-6 flex-grow">
+                            <h5 class="text-xl font-bold mb-3"><a href="{{ url('/viajes') }}#viaje-id-3" class="text-amepp-dark hover:text-amepp-turquesa transition duration-300 no-underline">Maravilla Natural: Cataratas</a></h5>
+                            <p class="text-gray-600">Siente la fuerza de la naturaleza en una de las maravillas del mundo.</p>
                         </div>
-                        <div class="card-footer bg-transparent border-top-0">
-                            <small class="text-muted">Publicado: 20 de Julio, 2024</small>
-                            <br>
-                            <small class="text-success fw-bold">Fecha del viaje: 05 de Noviembre, 2024</small>
+                        <div class="p-6 pt-0 border-t border-gray-100 mt-auto">
+                            <small class="text-gray-500 block mb-1">Publicado: 20 de Julio, 2024</small>
+                            <small class="text-green-600 font-bold">Fecha del viaje: 05 de Noviembre, 2024</small>
                         </div>
                     </div>
                 </div>
             </div>
+            
             <div class="text-center" data-aos="fade-up">
-                <a href="{{ url('/viajes') }}" class="btn btn-primary btn-lg">Ver Todos los Destinos</a>
+                <a href="{{ url('/viajes') }}" class="btn-primary text-lg px-10 py-4">Ver Todos los Destinos</a>
             </div>
         </div>
     </section>
 
     <!-- Sección Noticias -->
-    <section id="noticias" class="py-5 bg-light-subtle">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Últimas Noticias</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">Mantente informado sobre las
-                novedades de AMEPP.</p>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <!-- Ejemplo de Card Noticia -->
-                <div class="col" data-aos="flip-left" data-aos-delay="150">
-                    <div class="card h-100 custom-card shadow-sm">
-                        <img src="{{ asset('img/Noticias/comision(1).jpg') }}" class="card-img-top" alt="Imagen Noticia 1"
-                            style="height: 200px; object-fit: cover;">
-                        <div class="card-body">
-                            <small class="text-muted">15 Octubre, 2023</small>
-                            <h5 class="card-title mt-2">Nuevas Autoridades de Amepp</h5>
-                            <p class="card-text">AMEPP presenta las nuevas autoridades que van a conducir esta mutual.
-                            </p>
-                            <a href="#" class="btn btn-outline-primary btn-sm">Leer Más</a>
+    <section id="noticias" class="py-20 bg-amepp-light">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-headings font-bold text-amepp-morado mb-4 text-center relative pb-2 after:content-[''] after:block after:w-16 after:h-1 after:bg-gradient-to-r after:from-amepp-naranja after:to-amepp-rosadofluo after:mx-auto after:mt-2" data-aos="fade-up">Últimas Noticias</h2>
+            <p class="text-center text-xl text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">Mantente informado sobre las novedades de AMEPP.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Noticia 1 -->
+                <div class="h-full" data-aos="flip-left" data-aos-delay="150">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full relative border-t-4 border-amepp-morado flex flex-col hover:-translate-y-2 hover:shadow-xl transition duration-300">
+                        <img src="{{ asset('img/Noticias/comision(1).jpg') }}" class="w-full h-52 object-cover" alt="Nuevas Autoridades de Amepp">
+                        <div class="p-6 flex-grow">
+                            <small class="text-gray-500 block mb-2">15 Octubre, 2023</small>
+                            <h5 class="text-xl font-bold text-amepp-dark mb-3">Nuevas Autoridades de Amepp</h5>
+                            <p class="text-gray-600 mb-4">AMEPP presenta las nuevas autoridades que van a conducir esta mutual.</p>
+                            <a href="#" class="inline-block px-4 py-2 border-2 border-amepp-turquesa text-amepp-turquesa font-bold rounded-full hover:bg-amepp-turquesa hover:text-white transition duration-300 text-sm">Leer Más</a>
                         </div>
                     </div>
                 </div>
-                <!-- Añadir más cards de noticias -->
-                <div class="col" data-aos="flip-left" data-aos-delay="250">
-                    <div class="card h-100 custom-card shadow-sm">
-                        <img src="{{ asset('img/Noticias/asamblea2023(1).jpg') }}" class="card-img-top" alt="Imagen Noticia 2"
-                            style="height: 200px; object-fit: cover;"> <!-- Placeholder -->
-                        <div class="card-body">
-                            <small class="text-muted">10 Octubre, 2023</small>
-                            <h5 class="card-title mt-2">Jornada de Salud Preventiva</h5>
-                            <p class="card-text">Exitosa jornada de controles médicos gratuitos para nuestros afiliados.
-                            </p>
-                            <a href="#" class="btn btn-outline-primary btn-sm">Leer Más</a>
+                <!-- Noticia 2 -->
+                <div class="h-full" data-aos="flip-left" data-aos-delay="250">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full relative border-t-4 border-amepp-morado flex flex-col hover:-translate-y-2 hover:shadow-xl transition duration-300">
+                        <img src="{{ asset('img/Noticias/asamblea2023(1).jpg') }}" class="w-full h-52 object-cover" alt="Jornada de Salud Preventiva">
+                        <div class="p-6 flex-grow">
+                            <small class="text-gray-500 block mb-2">10 Octubre, 2023</small>
+                            <h5 class="text-xl font-bold text-amepp-dark mb-3">Jornada de Salud Preventiva</h5>
+                            <p class="text-gray-600 mb-4">Exitosa jornada de controles médicos gratuitos para nuestros afiliados.</p>
+                            <a href="#" class="inline-block px-4 py-2 border-2 border-amepp-turquesa text-amepp-turquesa font-bold rounded-full hover:bg-amepp-turquesa hover:text-white transition duration-300 text-sm">Leer Más</a>
                         </div>
                     </div>
                 </div>
-                <div class="col" data-aos="flip-left" data-aos-delay="350">
-                    <div class="card h-100 custom-card shadow-sm">
-                        <img src="{{ asset('img/Noticias/aumento(1).png') }}" class="card-img-top" alt="Imagen Noticia 3"
-                            style="height: 200px; object-fit: cover;"> <!-- Placeholder -->
-                        <div class="card-body">
-                            <small class="text-muted">05 Octubre, 2023</small>
-                            <h5 class="card-title mt-2">Apertura Nueva Sede</h5>
-                            <p class="card-text">Inauguramos una nueva delegación para estar más cerca tuyo.</p>
-                            <a href="#" class="btn btn-outline-primary btn-sm">Leer Más</a>
+                <!-- Noticia 3 -->
+                <div class="h-full" data-aos="flip-left" data-aos-delay="350">
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden h-full relative border-t-4 border-amepp-morado flex flex-col hover:-translate-y-2 hover:shadow-xl transition duration-300">
+                        <img src="{{ asset('img/Noticias/aumento(1).png') }}" class="w-full h-52 object-cover" alt="Apertura Nueva Sede">
+                        <div class="p-6 flex-grow">
+                            <small class="text-gray-500 block mb-2">05 Octubre, 2023</small>
+                            <h5 class="text-xl font-bold text-amepp-dark mb-3">Apertura Nueva Sede</h5>
+                            <p class="text-gray-600 mb-4">Inauguramos una nueva delegación para estar más cerca tuyo.</p>
+                            <a href="#" class="inline-block px-4 py-2 border-2 border-amepp-turquesa text-amepp-turquesa font-bold rounded-full hover:bg-amepp-turquesa hover:text-white transition duration-300 text-sm">Leer Más</a>
                         </div>
                     </div>
                 </div>
@@ -344,52 +299,48 @@
     </section>
 
     <!-- Sección Contacto -->
-    <section id="contacto" class="py-5">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Contacto y Afiliación</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">Estamos aquí para ayudarte. ¡Únete
-                a nuestra gran familia!</p>
-            <div class="row">
-                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
-                    <h4 class="mb-3">Envíanos tu Consulta</h4>
-                    <form id="contactForm">
-                        <div class="mb-3">
-                            <label for="contactName" class="form-label">Nombre Completo</label>
-                            <input type="text" class="form-control" id="contactName" placeholder="Tu Nombre" required>
+    <section id="contacto" class="py-20 bg-gradient-to-b from-amepp-gray to-amepp-light">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-headings font-bold text-amepp-morado mb-4 text-center relative pb-2 after:content-[''] after:block after:w-16 after:h-1 after:bg-gradient-to-r after:from-amepp-naranja after:to-amepp-rosadofluo after:mx-auto after:mt-2" data-aos="fade-up">Contacto y Afiliación</h2>
+            <p class="text-center text-xl text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">Estamos aquí para ayudarte. ¡Únete a nuestra gran familia!</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h4 class="text-2xl font-bold mb-6 text-amepp-dark">Envíanos tu Consulta</h4>
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label for="contactName" class="block text-gray-700 font-bold mb-2">Nombre Completo</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amepp-turquesa focus:ring-2 focus:ring-amepp-turquesa/20 transition duration-300" id="contactName" placeholder="Tu Nombre" required>
                         </div>
-                        <div class="mb-3">
-                            <label for="contactEmail" class="form-label">Correo Electrónico</label>
-                            <input type="email" class="form-control" id="contactEmail" placeholder="tuemail@ejemplo.com"
-                                required>
+                        <div>
+                            <label for="contactEmail" class="block text-gray-700 font-bold mb-2">Correo Electrónico</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amepp-turquesa focus:ring-2 focus:ring-amepp-turquesa/20 transition duration-300" id="contactEmail" placeholder="tuemail@ejemplo.com" required>
                         </div>
-                        <div class="mb-3">
-                            <label for="contactSubject" class="form-label">Asunto</label>
-                            <input type="text" class="form-control" id="contactSubject"
-                                placeholder="Ej: Consulta sobre afiliación" required>
+                        <div>
+                            <label for="contactSubject" class="block text-gray-700 font-bold mb-2">Asunto</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amepp-turquesa focus:ring-2 focus:ring-amepp-turquesa/20 transition duration-300" id="contactSubject" placeholder="Ej: Consulta sobre afiliación" required>
                         </div>
-                        <div class="mb-3">
-                            <label for="contactMessage" class="form-label">Mensaje</label>
-                            <textarea class="form-control" id="contactMessage" rows="4"
-                                placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        <div>
+                            <label for="contactMessage" class="block text-gray-700 font-bold mb-2">Mensaje</label>
+                            <textarea class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amepp-turquesa focus:ring-2 focus:ring-amepp-turquesa/20 transition duration-300" id="contactMessage" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                        <button type="submit" class="w-full py-3 bg-gradient-to-r from-amepp-naranja to-amepp-rosadofluo text-white font-bold rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transition duration-300 transform">Enviar Mensaje</button>
                     </form>
                 </div>
-                <div class="col-lg-5 offset-lg-1" data-aos="fade-left" data-aos-delay="100">
-                    <h4 class="mb-3">Información de Contacto</h4>
-                    <ul class="list-unstyled contact-info">
-                        <li><i class="bi bi-geo-alt-fill text-primary me-2"></i>Calle 9 de Julio, Capital, San Juan</li>
-                        <li><i class="bi bi-telephone-fill text-primary me-2"></i>(0264) 155890141</li>
-                        <li><i class="bi bi-envelope-fill text-primary me-2"></i>info@amepp.com.ar</li>
-                        <li><i class="bi bi-clock-fill text-primary me-2"></i>Lunes a Viernes: 8:00 - 13:00 hs</li>
+                <div data-aos="fade-left" data-aos-delay="100">
+                    <h4 class="text-2xl font-bold mb-6 text-amepp-dark">Información de Contacto</h4>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start text-lg text-gray-700"><i class="bi bi-geo-alt-fill text-amepp-turquesa text-2xl mr-3 mt-1"></i>Calle 9 de Julio, Capital, San Juan</li>
+                        <li class="flex items-start text-lg text-gray-700"><i class="bi bi-telephone-fill text-amepp-turquesa text-2xl mr-3 mt-1"></i>(0264) 155890141</li>
+                        <li class="flex items-start text-lg text-gray-700"><i class="bi bi-envelope-fill text-amepp-turquesa text-2xl mr-3 mt-1"></i>info@amepp.com.ar</li>
+                        <li class="flex items-start text-lg text-gray-700"><i class="bi bi-clock-fill text-amepp-turquesa text-2xl mr-3 mt-1"></i>Lunes a Viernes: 8:00 - 13:00 hs</li>
                     </ul>
-                    <h4 class="mt-4 mb-3">Nuestra Ubicación</h4>
-                    <div class="map-responsive">
+                    <h4 class="text-2xl font-bold mb-6 text-amepp-dark">Nuestra Ubicación</h4>
+                    <div class="rounded-2xl overflow-hidden shadow-lg h-64 w-full">
                         <iframe
                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3400.34759632338!2d-68.52257672347275!3d-31.542073902340373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96816a9c19234ca5%3A0x1fb2eb11194a06bc!2s9%20de%20Julio%20Este%20362%2C%20J5402AMH%20San%20Juan!5e0!3m2!1ses!2sar!4v1699905145508!5m2!1ses!2sar"
-                            width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"></iframe>
-
                     </div>
                 </div>
             </div>
